@@ -14,3 +14,5 @@ sudo yum install fontconfig java-21-openjdk -y
 sudo yum install jenkins -y
 sudo systemctl daemon-reload
 ```
+---
+<img width="786" height="438" alt="image" src="https://github.com/user-attachments/assets/6d96bd19-db40-495a-a87a-409ac06547ab" />
