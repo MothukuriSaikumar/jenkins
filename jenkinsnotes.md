@@ -21,4 +21,5 @@ sudo yum install jenkins -y
 sudo systemctl daemon-reload
 ```
 ---
+
 ![alt text](image.png)
