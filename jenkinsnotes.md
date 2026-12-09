@@ -1,0 +1,12 @@
+---
+A shift-left CI (Continuous Integration) process moves testing, code quality checks, and security scanning earlier in the software development lifecycle—right into local coding, pull requests, and initial CI builds rather than waiting for late QA or deployment stages. Catching defects while the code and context are still fresh in the developer's mind makes fixes faster and much cheaper
+---
+---
+sudo curl -o /etc/yum.repos.d/jenkins.repo \
+    https://pkg.jenkins.io/redhat-stable/jenkins.repo
+sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+# Add required dependencies for the jenkins package
+sudo yum install fontconfig java-21-openjdk -y
+sudo yum install jenkins -y
+sudo systemctl daemon-reload
+---
